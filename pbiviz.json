@@ -1,0 +1,23 @@
+{
+  "visual": {
+    "name": "PVNMatrixTable",
+    "displayName": "PVN Matrix Table",
+    "guid": "matrixPVN191",
+    "visualClassName": "Visual",
+    "version": "1.0.2.6",
+    "description": "A custom table visual for displaying fact_ram data",
+    "supportUrl": "www.linkedin.com/in/thế-thành-nguyễn-84122223a",
+    "gitHubUrl": ""
+  },
+  "apiVersion": "5.3.0",
+  "author": {
+    "name": "Thế Thành Nguyễn",
+    "email": "thethanhnguyen191@gmail.com"
+  },
+  "assets": {
+    "icon": "assets/logo.png"
+  },
+  "externalJS": [],
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json"
+}

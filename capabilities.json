@@ -1,0 +1,524 @@
+{
+  "dataRoles": [
+    {
+      "name": "step",
+      "kind": "Grouping",
+      "displayName": "Step ID"
+    },
+    {
+      "name": "taskName",
+      "kind": "Grouping",
+      "displayName": "Task Name"
+    },
+    {
+      "name": "role",
+      "kind": "Grouping",
+      "displayName": "Role ID"
+    },
+    {
+      "name": "assignment",
+      "kind": "Measure",
+      "displayName": "Assignment ID"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "matrix": {
+        "rows": {
+          "select": [
+            { "for": { "in": "step" } },
+            { "for": { "in": "taskName" } }
+          ],
+          "dataReductionAlgorithm": { "sample": {} }
+        },
+        "columns": {
+          "for": { "in": "role" }
+        },
+        "values": {
+          "select": [
+            { "for": { "in": "assignment" } }
+          ]
+        }
+      }
+    }
+  ],
+  "objects": {
+    "header": {
+      "displayName": "Header Settings",
+      "properties": {
+        "backgroundColor": {
+          "displayName": "Background Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontColor": {
+          "displayName": "Font Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontFamily": {
+          "displayName": "Font Family",
+          "type": {
+            "enumeration": [
+              {
+                "displayName": "Segoe UI",
+                "value": "Segoe UI, Tahoma, Geneva, Verdana, sans-serif"
+              },
+              {
+                "displayName": "Arial",
+                "value": "Arial, sans-serif"
+              },
+              {
+                "displayName": "Calibri",
+                "value": "Calibri, sans-serif"
+              },
+              {
+                "displayName": "Times New Roman",
+                "value": "Times New Roman, serif"
+              },
+              {
+                "displayName": "Courier New",
+                "value": "Courier New, monospace"
+              },
+              {
+                "displayName": "Roboto",
+                "value": "Roboto, sans-serif"
+              },
+              {
+                "displayName": "Open Sans",
+                "value": "Open Sans, sans-serif"
+              }
+            ]
+          }
+        },
+        "fontSize": {
+          "displayName": "Font Size",
+          "type": {
+            "numeric": true
+          }
+        },
+        "fontWeight": {
+          "displayName": "Font Weight",
+          "type": {
+            "enumeration": [
+              {
+                "displayName": "Normal",
+                "value": "normal"
+              },
+              {
+                "displayName": "Bold",
+                "value": "bold"
+              },
+              {
+                "displayName": "600",
+                "value": "600"
+              },
+              {
+                "displayName": "700",
+                "value": "700"
+              },
+              {
+                "displayName": "800",
+                "value": "800"
+              }
+            ]
+          }
+        },
+        "borderColor": {
+          "displayName": "Border Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "rows": {
+      "displayName": "Row Settings",
+      "properties": {
+        "backgroundColor": {
+          "displayName": "Background Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "alternateBackgroundColor": {
+          "displayName": "Alternate Background Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontColor": {
+          "displayName": "Font Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontFamily": {
+          "displayName": "Font Family",
+          "type": {
+            "enumeration": [
+              {
+                "displayName": "Segoe UI",
+                "value": "Segoe UI, Tahoma, Geneva, Verdana, sans-serif"
+              },
+              {
+                "displayName": "Arial",
+                "value": "Arial, sans-serif"
+              },
+              {
+                "displayName": "Calibri",
+                "value": "Calibri, sans-serif"
+              },
+              {
+                "displayName": "Times New Roman",
+                "value": "Times New Roman, serif"
+              },
+              {
+                "displayName": "Courier New",
+                "value": "Courier New, monospace"
+              },
+              {
+                "displayName": "Roboto",
+                "value": "Roboto, sans-serif"
+              },
+              {
+                "displayName": "Open Sans",
+                "value": "Open Sans, sans-serif"
+              }
+            ]
+          }
+        },
+        "fontSize": {
+          "displayName": "Font Size",
+          "type": {
+            "numeric": true
+          }
+        },
+        "hoverColor": {
+          "displayName": "Hover Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "selection": {
+      "displayName": "Selection Settings",
+      "properties": {
+        "backgroundColor": {
+          "displayName": "Background Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "borderColor": {
+          "displayName": "Border Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontWeight": {
+          "displayName": "Font Weight",
+          "type": {
+            "enumeration": [
+              {
+                "displayName": "Normal",
+                "value": "normal"
+              },
+              {
+                "displayName": "Bold",
+                "value": "bold"
+              },
+              {
+                "displayName": "600",
+                "value": "600"
+              },
+              {
+                "displayName": "700",
+                "value": "700"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "general": {
+      "displayName": "General Settings",
+      "properties": {
+        "borderRadius": {
+          "displayName": "Border Radius",
+          "type": {
+            "numeric": true
+          }
+        },
+        "shadowColor": {
+          "displayName": "Shadow Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "shadowIntensity": {
+          "displayName": "Shadow Intensity",
+          "type": {
+            "numeric": true
+          }
+        }
+      }
+    },
+    "approval": {
+      "displayName": "Approval Highlighting",
+      "properties": {
+        "backgroundColor": {
+          "displayName": "Background Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontColor": {
+          "displayName": "Font Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "borderColor": {
+          "displayName": "Border Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontWeight": {
+          "displayName": "Font Weight",
+          "type": {
+            "enumeration": [
+              {
+                "displayName": "Normal",
+                "value": "normal"
+              },
+              {
+                "displayName": "Bold",
+                "value": "bold"
+              },
+              {
+                "displayName": "600",
+                "value": "600"
+              },
+              {
+                "displayName": "700",
+                "value": "700"
+              },
+              {
+                "displayName": "800",
+                "value": "800"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "valueCell": {
+      "displayName": "Value Cell Settings",
+      "properties": {
+        "backgroundColor": {
+          "displayName": "Background Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontColor": {
+          "displayName": "Font Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontFamily": {
+          "displayName": "Font Family",
+          "type": {
+            "enumeration": [
+              {
+                "displayName": "Segoe UI",
+                "value": "Segoe UI, Tahoma, Geneva, Verdana, sans-serif"
+              },
+              {
+                "displayName": "Arial",
+                "value": "Arial, sans-serif"
+              },
+              {
+                "displayName": "Calibri",
+                "value": "Calibri, sans-serif"
+              },
+              {
+                "displayName": "Times New Roman",
+                "value": "Times New Roman, serif"
+              },
+              {
+                "displayName": "Courier New",
+                "value": "Courier New, monospace"
+              }
+            ]
+          }
+        },
+        "fontSize": {
+          "displayName": "Font Size",
+          "type": {
+            "numeric": true
+          }
+        },
+        "fontWeight": {
+          "displayName": "Font Weight",
+          "type": {
+            "enumeration": [
+              {
+                "displayName": "Normal",
+                "value": "normal"
+              },
+              {
+                "displayName": "Bold",
+                "value": "bold"
+              },
+              {
+                "displayName": "600",
+                "value": "600"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "taskCell": {
+      "displayName": "Task Cell Settings",
+      "properties": {
+        "backgroundColor": {
+          "displayName": "Background Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontColor": {
+          "displayName": "Font Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "fontFamily": {
+          "displayName": "Font Family",
+          "type": {
+            "enumeration": [
+              {
+                "displayName": "Segoe UI",
+                "value": "Segoe UI, Tahoma, Geneva, Verdana, sans-serif"
+              },
+              {
+                "displayName": "Arial",
+                "value": "Arial, sans-serif"
+              },
+              {
+                "displayName": "Calibri",
+                "value": "Calibri, sans-serif"
+              },
+              {
+                "displayName": "Times New Roman",
+                "value": "Times New Roman, serif"
+              }
+            ]
+          }
+        },
+        "fontSize": {
+          "displayName": "Font Size",
+          "type": {
+            "numeric": true
+          }
+        },
+        "fontWeight": {
+          "displayName": "Font Weight",
+          "type": {
+            "enumeration": [
+              {
+                "displayName": "Normal",
+                "value": "normal"
+              },
+              {
+                "displayName": "Bold",
+                "value": "bold"
+              },
+              {
+                "displayName": "600",
+                "value": "600"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "privileges": []
+}
